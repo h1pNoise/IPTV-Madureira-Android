@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "packageName": "pt.onda.player",
-  "versionCode": 32,
-  "versionName": "1.30.1",
+  "versionCode": 33,
+  "versionName": "1.31",
   "minSdk": 26,
-  "apkUrl": "https://github.com/h1pNoise/IPTV-Madureira-Android/releases/download/v1.30.1/IPTV-Madureira-1.30.1.apk",
-  "apkSize": 93913676,
-  "sha256": "bf529a08da35b683d74b2483f3114b8c7d3ecf5c53662e81df2117dc99588180",
-  "releaseNotes": "Versão de teste do atualizador automático."
+  "apkUrl": "https://github.com/h1pNoise/IPTV-Madureira-Android/releases/download/v1.31/IPTV-Madureira-1.31.apk",
+  "apkSize": 93913677,
+  "sha256": "2eca604f1f2d3ffb85c506836ecbc4fd741426b1700f58fea1b185dc5894028c",
+  "releaseNotes": "Melhora a atualização: consulta sem cache e nova verificação ao regressar à app."
 }
