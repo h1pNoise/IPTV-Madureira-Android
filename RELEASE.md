@@ -1,3 +1,7 @@
-Corrige a procura de atualizações: desativa cache, usa um endereço diferente por consulta e volta a verificar ao regressar à app (intervalo mínimo de 30 segundos).
+Corrige a verificação de APK no Android 9/BlueStacks pedindo os dois indicadores de certificados exigidos nesta versão do Android. Mantém as verificações de integridade, assinatura, pacote e versão.
 
-Instala por cima da versão existente. Versão interna 33. Compilação e testes passaram; assinatura original preservada.
+Inclui percentagem da descarga no painel, indicação da etapa em caso de falha, consulta sem cache e nova verificação ao regressar à app.
+
+Pode ser instalada por cima da versão anterior para ativar o atualizador corrigido.
+
+A versão 1.33 permite testar o fluxo de atualização da versão 1.32 corrigida. Ambas incluem a mesma correção.
