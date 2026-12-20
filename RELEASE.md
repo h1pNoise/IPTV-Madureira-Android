@@ -1,7 +1,5 @@
-Ao abrir a app, procura uma nova versão no GitHub, descarrega automaticamente e pergunta se queres instalar.
+Versão de teste do atualizador automático (1.30.1).
 
-Inclui o botão Atualizações da app no ecrã de entrada e na Conta. Mantém o identificador e assinatura anteriores para atualizar sem desinstalar.
+Ao abrir a versão 1.30, a app deve detetar esta atualização, descarregá-la e pedir confirmação para instalar.
 
-Instala esta APK uma vez para ativar as próximas atualizações pela própria app. O Android pode pedir Permitir desta origem e confirmação da instalação.
-
-Compilação, testes de regressão, regras do atualizador, assinatura e alinhamento verificados. O instalador ainda não foi testado num dispositivo físico.
+Depois de instalar, confirma Conta → Sobre o leitor: IPTV Madureira 1.30.1. As funcionalidades e os dados mantêm-se.
